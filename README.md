@@ -20,7 +20,7 @@ We haven't told you what to build. Deciding that is part of the exercise.
 3. **Set the visibility to Private.**
 4. Create the repository.
 
-Then add **@laurence-barry** and **@dave-r-cintra** as collaborators: your repo →
+Then add **@joethompson-cintra**, **@dave-r-cintra** and **connorb-cintra** as collaborators: your repo →
 Settings → Collaborators → Add people.
 
 ## 2. Get a Jira instance
